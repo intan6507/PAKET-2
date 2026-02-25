@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AESTHETIC - Midnight Premium Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        .aesthetic-bg {
+            background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        .dark-glass {
+            background: rgba(23, 23, 23, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .product-card {
+            background: rgba(28, 28, 28, 0.8);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .product-card:hover {
+            border-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(-5px);
+            background: rgba(40, 40, 40, 0.9);
+        }
+
+        .category-btn.active {
+            background-color: white !important;
+            color: #171717 !important;
+            border-color: white !important;
+        }
+    </style>
+</head>
+<body class="aesthetic-bg text-gray-100">
+
+    <nav class="sticky top-0 w-full z-50 dark-glass">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-widest uppercase italic text-white">Aesthetic.</div>
+            <div class="hidden md:flex space-x-8 text-[11px] font-bold uppercase tracking-[0.2em] text-gray-300">
+                <a href="#story" class="hover:text-white transition">Story</a>
+                <a href="#lookbook" class="hover:text-white transition">Lookbook</a>
+                <a href="#catalog" class="hover:text-white transition">Katalog</a>
+            </div>
+            <a href="#beli" class="bg-white text-black px-5 py-2 text-[10px] font-bold uppercase tracking-widest hover:bg-gray-200 transition">Order Paket 2</a>
+        </div>
+    </nav>
+
+    <header class="relative overflow-hidden border-b border-white/10 bg-black/60">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 min-h-[80vh] items-center px-6 py-20">
+            <div class="z-10 order-2 md:order-1">
+                <span class="inline-block text-gray-400 text-xs font-bold uppercase tracking-[0.4em] mb-6">— Eksklusif Paket 2</span>
+                <h1 class="text-6xl md:text-8xl leading-tight mb-8 text-white drop-shadow-lg">Luxuriously <br><span class="italic font-light">Dark.</span></h1>
+                <p class="text-gray-300 text-lg mb-12 max-w-sm leading-relaxed">Koleksi kurasi terbaik dari gaun, atasan, hingga celana premium.</p>
+                <div class="flex gap-6">
+                    <a href="#catalog" class="bg-white text-black px-10 py-4 text-xs font-bold uppercase tracking-widest hover:bg-gray-200 transition">Mulai Belanja</a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 relative">
+                <div class="aspect-[4/5] rounded-sm overflow-hidden grayscale hover:grayscale-0 transition duration-1000 border border-white/20 shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="story" class="py-32 px-6 bg-black/80 backdrop-blur-sm">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-sm font-bold tracking-[0.5em] text-gray-500 uppercase mb-8">Our Story</h2>
+            <p class="text-3xl md:text-5xl leading-tight text-white font-medium italic">"Kami tidak membuat tren, kami menciptakan standar baru dalam keanggunan."</p>
+        </div>
+    </section>
+
+    <section id="lookbook" class="py-32 px-6 bg-black/90">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-center text-4xl font-bold text-white mb-20 uppercase tracking-widest">Seasonal Lookbook</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-[3/5] bg-gray-800 overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700">
+                </div>
+                <div class="aspect-[3/5] bg-gray-800 overflow-hidden mt-12 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1550639525-c97d455acf70?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700">
+                </div>
+                <div class="aspect-[3/5] bg-gray-800 overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700">
+                </div>
+                <div class="aspect-[3/5] bg-gray-800 overflow-hidden mt-12 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalog" class="py-32 px-6 bg-black/80 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-20 gap-8">
+                <div class="text-center md:text-left">
+                    <h2 class="text-4xl font-bold text-white mb-2 uppercase tracking-tighter">Collections</h2>
+                    <p class="text-gray-400 text-sm italic">Minimalis. Tajam. Berkelas.</p>
+                </div>
+                <div class="flex gap-2 flex-wrap justify-center">
+                    <button class="category-btn active px-6 py-2 border border-white/30 text-[10px] font-bold uppercase tracking-widest transition" data-filter="all">All</button>
+                    <button class="category-btn px-6 py-2 border border-white/30 text-[10px] font-bold uppercase tracking-widest transition text-gray-300" data-filter="tops">Tops</button>
+                    <button class="category-btn px-6 py-2 border border-white/30 text-[10px] font-bold uppercase tracking-widest transition text-gray-300" data-filter="dress">Dress</button>
+                    <button class="category-btn px-6 py-2 border border-white/30 text-[10px] font-bold uppercase tracking-widest transition text-gray-300" data-filter="bottoms">Bottoms</button>
+                </div>
+            </div>
+
+            <div id="product-grid" class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="product-item product-card group p-4" data-category="bottoms">
+                    <div class="aspect-[3/4] overflow-hidden bg-black/50 mb-6">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-lg font-bold text-white uppercase tracking-tight">Classic Trouser</h3>
+                        <span class="text-white font-light tracking-widest">Rp 349k</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">Celana panjang dengan potongan slim-fit yang memberikan kesan jenjang.</p>
+                    <div class="flex gap-4 pt-4 border-t border-white/10">
+                        <a href="#" class="text-xs font-bold text-orange-400">SHOPEE <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="product-item product-card group p-4" data-category="dress">
+                    <div class="aspect-[3/4] overflow-hidden bg-black/50 mb-6">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-lg font-bold text-white uppercase tracking-tight">Silk Evening</h3>
+                        <span class="text-white font-light tracking-widest">Rp 489k</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">Gaun sutra hitam minimalis untuk kesan elegan yang kuat.</p>
+                    <div class="flex gap-4 pt-4 border-t border-white/10">
+                        <a href="#" class="text-xs font-bold text-orange-400">SHOPEE <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="product-item product-card group p-4" data-category="bottoms">
+                    <div class="aspect-[3/4] overflow-hidden bg-black/50 mb-6">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-lg font-bold text-white uppercase tracking-tight">Wide-Leg Pant</h3>
+                        <span class="text-white font-light tracking-widest">Rp 389k</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">Potongan lebar yang nyaman dan sangat estetik untuk outfit harian.</p>
+                    <div class="flex gap-4 pt-4 border-t border-white/10">
+                        <a href="#" class="text-xs font-bold text-orange-400">SHOPEE <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="product-item product-card group p-4" data-category="tops">
+                    <div class="aspect-[3/4] overflow-hidden bg-black/50 mb-6">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-lg font-bold text-white uppercase tracking-tight">Essential Linen</h3>
+                        <span class="text-white font-light tracking-widest">Rp 249k</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">Kemeja linen bersih untuk tampilan profesional yang santai.</p>
+                    <div class="flex gap-4 pt-4 border-t border-white/10">
+                        <a href="#" class="text-xs font-bold text-orange-400">SHOPEE <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beli" class="py-32 px-6 bg-black/90 backdrop-blur-md border-t border-white/10 text-center">
+        <h2 class="text-5xl font-bold mb-10 text-white italic">Upgrade to Aesthetic.</h2>
+        <a href="https://wa.me/628123456789" class="bg-green-600 text-white px-16 py-6 rounded-full font-bold text-xl inline-block hover:bg-green-500 transition shadow-2xl">Pesan Paket 2</a>
+    </section>
+
+    <footer class="py-10 bg-black text-center text-gray-600 text-[10px] tracking-widest uppercase">
+        &copy; 2026 Aesthetic Midnight Premium.
+    </footer>
+
+    <script>
+        const filterButtons = document.querySelectorAll('.category-btn');
+        const productItems = document.querySelectorAll('.product-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                filterButtons.forEach(btn => btn.classList.remove('active', 'text-white'));
+                button.classList.add('active');
+                const filterValue = button.getAttribute('data-filter');
+                productItems.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+                    if (filterValue === 'all' || filterValue === itemCategory) {
+                        item.style.display = 'block';
+                        setTimeout(() => { 
+                            item.style.opacity = '1'; 
+                            item.style.transform = 'scale(1)'; 
+                        }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.95)';
+                        setTimeout(() => { 
+                            item.style.display = 'none'; 
+                        }, 300);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
